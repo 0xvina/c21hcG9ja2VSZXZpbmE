@@ -12,47 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Revina =====
-[1]Revina      |05:07:23 | 04-12-2026| login OK @revinacalista | score=3960 rank=1638
-[1]Revina      |05:07:23 | 04-12-2026| serverTime=2026-12-04T05:07:23.000Z local=2026-12-04T05:07:23.971Z
+[1]Revina      |13:11:56 | 05-12-2026| login OK @revinacalista | score=4040 rank=1577
+[1]Revina      |13:11:56 | 05-12-2026| serverTime=2026-12-05T13:11:56.000Z local=2026-12-05T13:11:56.455Z
 --> [1]Revina menjalankan: Claim Daily
-[1]Revina      |05:07:25 | 04-12-2026| daily: OK +10 poin score=3970
---> [1]Revina menjalankan: Auto All Tasks (7 pending)
-[1]Revina      |05:07:26 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717386534063286
-[1]Revina      |05:07:26 | 04-12-2026| delay 10s...
-[1]Revina      |05:07:37 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717340848129480
-[1]Revina      |05:07:37 | 04-12-2026| delay 10s...
-[1]Revina      |05:07:48 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717602472027086
-[1]Revina      |05:07:48 | 04-12-2026| delay 10s...
-[1]Revina      |05:08:00 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717439561453590
-[1]Revina      |05:08:00 | 04-12-2026| delay 10s...
-[1]Revina      |05:08:11 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717693305758193
-[1]Revina      |05:08:11 | 04-12-2026| delay 10s...
-[1]Revina      |05:08:22 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717673359462354
-[1]Revina      |05:08:22 | 04-12-2026| delay 10s...
-[1]Revina      |05:08:34 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/revinacalista/status/2128717472909259841
-[1]Revina      |05:08:34 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Revina      |05:08:35 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/revinacalista/status/2128717793864703767
+[1]Revina      |13:11:58 | 05-12-2026| daily: OK +10 poin score=4050
+--> [1]Revina menjalankan: Auto All Tasks (9 pending)
+[1]Revina      |13:12:00 | 05-12-2026| [1/9] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201726433610576
+[1]Revina      |13:12:00 | 05-12-2026| delay 10s...
+[1]Revina      |13:12:11 | 05-12-2026| [2/9] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201637104379191
+[1]Revina      |13:12:11 | 05-12-2026| delay 10s...
+[1]Revina      |13:12:23 | 05-12-2026| [3/9] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201962916539492
+[1]Revina      |13:12:23 | 05-12-2026| delay 10s...
+[1]Revina      |13:12:35 | 05-12-2026| [4/9] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201655566035433
+[1]Revina      |13:12:35 | 05-12-2026| delay 10s...
+[1]Revina      |13:12:47 | 05-12-2026| [5/9] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201903426272025
+[1]Revina      |13:12:47 | 05-12-2026| delay 10s...
+[1]Revina      |13:12:58 | 05-12-2026| [6/9] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201738039035017
+[1]Revina      |13:12:58 | 05-12-2026| delay 10s...
+[1]Revina      |13:13:10 | 05-12-2026| [7/9] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129201808715053782
+[1]Revina      |13:13:10 | 05-12-2026| delay 10s...
+[1]Revina      |13:13:22 | 05-12-2026| [8/9] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129202163428187385
+[1]Revina      |13:13:22 | 05-12-2026| delay 10s...
+[1]Revina      |13:13:34 | 05-12-2026| [9/9] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/revinacalista/status/2129202036383099113
+[1]Revina      |13:13:34 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Revina      |13:13:35 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/revinacalista/status/2129202067685320513
 --> [1]Revina menjalankan: Watch Anime
-[1]Revina      |05:08:35 | 04-12-2026| watch: semua video sudah completed
+[1]Revina      |13:13:36 | 05-12-2026| watch: semua video sudah completed
 --> [1]Revina menjalankan: Read Article
-[1]Revina      |05:08:37 | 04-12-2026| news: 37/38 artikel selesai dibaca
-[1]Revina      |05:08:37 | 04-12-2026| mint eligibility: {"userId":"1774458608211935232","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@reeviinaa","status":"submitted","revision":"4e74200e-8c7e-43a8-890a-ef30c44172e2
-[1]Revina      |05:08:43 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
+[1]Revina      |13:13:37 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Revina      |13:13:38 | 05-12-2026| mint eligibility: {"userId":"1774458608211935232","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@reeviinaa","status":"submitted","revision":"4e74200e-8c7e-43a8-890a-ef30c44172e2
+[1]Revina      |13:13:38 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Revina menjalankan: Quiz Anime
 --> [1]Revina menjalankan: Music Missions (realtime, bisa lama!)
-[1]Revina      |05:08:46 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Revina      |05:08:46 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Revina      |05:08:46 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Revina      |05:08:46 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Revina      |13:13:40 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Revina      |13:13:41 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Revina      |13:13:41 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Revina      |13:13:41 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Revina menjalankan: Claim Missions
-[1]Revina      |05:08:47 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Revina      |05:08:47 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Revina      |05:08:47 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Revina      |13:13:41 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Revina      |13:13:41 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Revina      |13:13:41 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Revina menjalankan: Check Eligibility
 
 --- eligibility [1]Revina ---
-  @revinacalista | score=3960 rank=1638
-  tasks    [############--------] 11/18
+  @revinacalista | score=4040 rank=1577
+  tasks    [#######-------------] 5/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -63,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Revina menjalankan: Read Manga
-[1]Revina      |05:08:49 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Revina      |13:13:43 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Revina menjalankan: Get Gift
-[1]Revina      |05:08:50 | 04-12-2026| gift: 3/12 belum diterima
-[1]Revina      |05:08:51 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Revina      |05:08:53 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Revina      |05:08:55 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Revina      |13:13:46 | 05-12-2026| gift: 3/12 belum diterima
+[1]Revina      |13:13:46 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Revina      |13:13:49 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Revina      |13:13:51 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Revina menjalankan: Setup Profile
-[1]Revina      |05:08:58 | 04-12-2026| profile: bio="https://x.com/revinacalista" fav=kagura rewardAt=1791707566
-[1]Revina      |05:08:58 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Revina      |13:13:54 | 05-12-2026| profile: bio="https://x.com/revinacalista" fav=kagura rewardAt=1791707566
+[1]Revina      |13:13:54 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Revina menjalankan: Bind Wallet
-[1]Revina      |05:08:58 | 04-12-2026| wallet: sudah terikat DXNKyJjT84... (solana)
+[1]Revina      |13:13:55 | 05-12-2026| wallet: sudah terikat DXNKyJjT84... (solana)
 
 == RINGKASAN ==
-- Revina: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Revina: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
